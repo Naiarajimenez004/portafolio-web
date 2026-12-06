@@ -28,10 +28,11 @@ import Footer from '@/components/ui/footer/footer.vue';
  <main class="min-h-screen bg-blue-900/70 px-6 py-12">
     <div class="mx-auto flex max-w-5xl flex-col gap-10 bg-blue-900/70">
       <article class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
-        <div
-          aria-label="src/imagenes/noname.jpg"
-          class="aspect-square w-full shrink-0 rounded-lg bg-purple-950/60 md:w-64"
-        ></div>
+        <img
+            src="/public/imagenes/noname.jpg"
+            alt="Noname"
+            class="aspect-square w-full shrink-0 rounded-lg object-cover md:w-80"
+        />
         <div class="min-h-40 w-full flex-1 rounded-lg bg-purple-950/30 p-6">
           <div class="space-y-4 text-indigo-100 leading-relaxed">
             <p class="times-new-roman">
@@ -51,10 +52,11 @@ import Footer from '@/components/ui/footer/footer.vue';
       </article>
 
       <article class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
-        <div
-          aria-label="src/imagenes/greta.jpg"
-          class="aspect-square w-full shrink-0 rounded-lg bg-purple-950/60 md:w-64"
-        ></div>
+        <img
+            src="/public/imagenes/greta.jpg"
+            alt="Greta"
+            class="aspect-square w-full shrink-0 rounded-lg object-cover md:w-80"
+        />
         <div class="min-h-40 w-full flex-1 rounded-lg bg-purple-950/30 p-6">
           <div class="space-y-4 text-indigo-100 leading-relaxed">
             <p class="times-new-roman">
