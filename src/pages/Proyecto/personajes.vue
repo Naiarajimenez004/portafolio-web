@@ -1,6 +1,15 @@
 <script setup lang="ts">
 import Footer from '@/components/ui/footer/footer.vue';
+import { ref } from 'vue'
+import {
+  Pagination,
+  PaginationContent,
+  PaginationItem,
+  PaginationNext,
+  PaginationPrevious,
+} from '@/components/ui/pagination'
 
+const paginaActual = ref(1)
 
 
 </script>
@@ -27,7 +36,8 @@ import Footer from '@/components/ui/footer/footer.vue';
 
  <main class="min-h-screen bg-blue-900/70 px-6 py-12">
     <div class="mx-auto flex max-w-5xl flex-col gap-10 bg-blue-900/70">
-      <article class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
+      <article  v-if="paginaActual === 1" class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
+        <h2 class="mb-3 text-center text-2xl font-medium text-indigo-100">Noname</h2>
         <img
             src="/public/imagenes/noname.jpg"
             alt="Noname"
@@ -36,7 +46,7 @@ import Footer from '@/components/ui/footer/footer.vue';
         <div class="min-h-40 w-full flex-1 rounded-lg bg-purple-950/30 p-6">
           <div class="space-y-4 text-indigo-100 leading-relaxed">
             <p class="times-new-roman">
-              NONAME, es una estudiante de último grado de instituto de 17 años. “NONAME” viene a partir de no querer ponerle un nombre, al igual que no hay un contexto geográfico claro (aunque se sobreentiende que es España). A lo largo de todo el cortometraje no se menciona su nombre. Con esto mi intención es que sirva de espejo para que el espectador se pueda sentir identificado y se proyecte en ella. Está inspirada en mi misma (la directora:) a su edad.
+              Es una estudiante de último grado de instituto de 17 años. “NONAME” viene a partir de no querer ponerle un nombre, al igual que no hay un contexto geográfico claro (aunque se sobreentiende que es España). A lo largo de todo el cortometraje no se menciona su nombre. Con esto mi intención es que sirva de espejo para que el espectador se pueda sentir identificado y se proyecte en ella. Está inspirada en mi misma (la directora:) a su edad.
             </p>
             <p class="times-new-roman">
               Al mismo tiempo que estudia, trabaja en una cafetería a medio tiempo y práctica de manera obsesiva la confección de prendas, ya que su sueño es ser diseñadora. Su agenda está constantemente apretada y sus niveles de ansiedad por los aires. Llega a tal punto que permanece varios días sin dormir, ahí es cuando sucede lo paranormal; ¿es una pesadilla?, ¿es real?, ¿solo ella pasa por esto?
@@ -51,7 +61,8 @@ import Footer from '@/components/ui/footer/footer.vue';
         </div>
       </article>
 
-      <article class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
+      <article v-else class="flex flex-col items-center gap-6 rounded-xl bg-purple-900/40 p-6 shadow-md md:flex-row">
+      <h2 class="mb-3 text-center text-2xl font-medium text-indigo-100">Greta</h2>
         <img
             src="/public/imagenes/greta.jpg"
             alt="Greta"
@@ -71,6 +82,21 @@ import Footer from '@/components/ui/footer/footer.vue';
           </div>
         </div>
       </article>
+
+        <Pagination 
+        v-model:page="paginaActual"
+        :total="2"
+        :items-per-page="1"        
+        class="mt-8 flex justify-center"
+        >
+            <PaginationContent>
+            <PaginationPrevious>Anterior</PaginationPrevious>
+            <PaginationItem :value="1" :is-active="paginaActual === 1">1</PaginationItem>
+            <PaginationItem :value="2" :is-active="paginaActual === 2">2</PaginationItem>
+            <PaginationNext>Siguiente</PaginationNext>
+            </PaginationContent>
+        </Pagination>
+
     </div>
   </main>
     </div>
