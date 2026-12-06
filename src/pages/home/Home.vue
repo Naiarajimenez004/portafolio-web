@@ -40,7 +40,7 @@
 <style scoped>
 
 .home-page {
-  background-image: url('/public/imagenes/fondoo.jpg');
+  background-image: url('/imagenes/fondoo.jpg');
   background-size: cover;
   background-position: center;
   background-position: bottom;

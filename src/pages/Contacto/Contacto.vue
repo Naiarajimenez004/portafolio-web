@@ -97,11 +97,11 @@ const mostrarNotificacion = () => {
                 type="button"
                
                 @click="() =>
-                toast('Event has been created', {
-                    description: 'Sunday, December 03, 2023 at 9:00 AM',
+                toast('Mensaje enviado', {
+                    description: '¡Gracias por tu mensaje!, nos pondremos en contacto contigo lo antes posible',
                     action: {
-                    label: 'Undo',
-                    onClick: () => console.log('Undo'),
+                    label: 'Deshacer',
+                    onClick: () => console.log('Deshacer acción'),
                     },
                 })              
               "
