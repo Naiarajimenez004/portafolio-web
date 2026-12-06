@@ -3,7 +3,7 @@ import { createRouter, createWebHashHistory } from "vue-router";
 import Proyecto from "@/pages/Proyecto/Proyecto.vue";
 import Nosotras from "@/pages/Nosotras/Nosotras.vue";
 import Contacto from "@/pages/Contacto/Contacto.vue";
-import Referentes from "@/pages/Proyecto/referentes.vue";
+import Referentes from "@/pages/Proyecto/Referentes.vue";
 import personajes from "@/pages/Proyecto/personajes.vue";
 
 
