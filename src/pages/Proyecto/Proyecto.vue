@@ -54,7 +54,7 @@ import Footer from '@/components/ui/footer/footer.vue';
 
         <div class="mt-30 mx-auto flex justify-center text-4xl">
             <button class="font-satoshi font-bold text-blue-900 bg-blue-900/20 px-4 py-4 hover:text-white transition-colors">
-            Más información
+             <RouterLink to="/Referentes">Más información</RouterLink>
             </button>
 
         </div> 
@@ -86,6 +86,5 @@ import Footer from '@/components/ui/footer/footer.vue';
   background-repeat: no-repeat;
 
 }
-
 
 </style>
