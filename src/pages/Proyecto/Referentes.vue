@@ -14,16 +14,16 @@ const fotos = [
 <template>
 
     <div class="min-h-screen bg-blue-950 flex flex-col px-8">
-    <nav class="flex w-full items-center justify-between py-6">
+    <nav class="flex w-full items-center justify-between py-6 bg-black/50">
       <RouterLink
         to="/Proyecto"
-        class="rounded-md bg-blue-800 px-7 py-4 font-semibold text-white transition-colors hover:bg-blue-700"
+        class="rounded-md bg-blue-850 px-7 py-4 font-semibold text-white transition-colors hover:bg-blue-700/45"
       >
         Atrás
       </RouterLink>
       <RouterLink
         to="/Personajes"
-        class="rounded-md bg-blue-800 px-7 py-4 font-semibold text-white transition-colors hover:bg-blue-700"
+        class="rounded-md bg-blue-850 px-7 py-4 font-semibold text-white transition-colors hover:bg-blue-700/45"
       >
         Personajes
       </RouterLink>
