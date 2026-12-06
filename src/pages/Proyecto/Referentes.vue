@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Footer from '@/components/ui/footer/footer.vue';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel'
 
 const fotos = [
@@ -13,8 +14,8 @@ const fotos = [
 
 <template>
 
-    <div class="min-h-screen bg-blue-950 flex flex-col px-8">
-    <nav class="flex w-full items-center justify-between py-6 bg-black/50">
+    <div class="min-h-screen bg-blue-900/70 flex flex-col">
+    <nav class="flex w-full items-center justify-between bg-black/50 px-8 py-6">
       <RouterLink
         to="/Proyecto"
         class="rounded-md bg-blue-850 px-7 py-4 font-semibold text-white transition-colors hover:bg-blue-700/45"
@@ -49,10 +50,10 @@ const fotos = [
         <CarouselNext />
       </Carousel>
     </main>
-    
+
     </div>
 
-
+    <Footer class="mt-auto"/>
 
 </template>
 
